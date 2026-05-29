@@ -11,7 +11,9 @@ import {
   Sparkles,
   Search,
   CheckCircle,
-  AlertCircle
+  AlertCircle,
+  Send,
+  CreditCard
 } from 'lucide-react';
 import { 
   LineChart, 
